@@ -151,6 +151,7 @@ declared contribution and the repository link.
   photographs of people are used.
 - **Completeness rule** — every project block on this page carries the same seven parts: title,
   research question, visualization, findings, limitation, status and repository link.
+- **Commit** — this rebuild is committed as `6bd21e7`; the previous version remains in the history (and `5feaeeb` before it).
 - **Privacy check** — no student IDs, credentials or restricted data appear on the site; the project
   repository replaces IDs with `[Student ID removed]`.
 
