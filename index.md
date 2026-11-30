@@ -113,7 +113,7 @@ triangulation to the large cities of Germany and Great Britain.
 ![Figure 6: Voronoi diagram of large cities](images/cell11.png)
 *Figure 6: Voronoi tessellation of cities with a recorded population above 100,000.*
 
-**Repository:** [CISC7204-mc652817-2026GitHub → Tutorial08-Cities](https://github.com/kongkinmeng/CISC7204-mc652817-2026GitHub/tree/main/Tutorial08-Cities)
+**Repository:** [CISC7204-Kong Kin Meng7-2026GitHub → Tutorial08-Cities](https://github.com/kongkinmeng/CISC7204-Kong Kin Meng7-2026GitHub/tree/main/Tutorial08-Cities)
 
 ---
 
