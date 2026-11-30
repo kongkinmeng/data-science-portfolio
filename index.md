@@ -1,6 +1,6 @@
 # Kong Kin Meng — Data Science Portfolio
 
-Hi, I'm **Kong Kin Meng** (mc65281), a data science student at the **University of Macau**. This site
+Hi, I'm **Kong Kin Meng**, a data science student at the **University of Macau**. This site
 collects my data science work — from a course exercise in geospatial visualization to a full team
 project on Macao's visitor economy — and, for each project, states the research question, the data
 behind it, what I found, what the analysis cannot support, and where the code lives.
