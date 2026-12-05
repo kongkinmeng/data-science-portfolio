@@ -43,7 +43,7 @@ banded out of the estimation window rather than smoothed over.*
 - **Arrivals and ridership co-move** — r = 0.759 monthly (n = 36, p = 8.2 × 10⁻⁸) and r = 0.917 quarterly.
 - **Arrivals and hotel occupancy co-move more strongly** — r = 0.913 monthly, r = 0.970 quarterly.
 - **But occupancy adds nothing once arrivals are controlled** — the raw correlation of 0.741 collapses to
-  a partial r = 0.179 (p = 0.296): the apparent link is largely the demand scale speaking.
+  a partial r = 0.179 (p = 0.303): the apparent link is largely the demand scale speaking.
 - **The supply is spatially misaligned** — Taipa & Cotai absorbs 56.1% of visitor headcount against only
   28.7% of scheduled departures (ratio 0.51, i.e. 203 departures per visitor), while the Peninsula has 42.2% of headcount
   against 66.4% of departures (ratio 1.57, 66 departures per visitor).
@@ -66,7 +66,7 @@ carry a fifth of the visitors and almost none of the scheduled service.*
 
 ![Figure 4: District-level visitor load](images/team_district_choropleth.png)
 *Figure 4: The 24 DSEC statistical districts — visitor load, its 2026 shift and its density. Cotai alone
-holds 43.7% of headcount on a single district.*
+holds 43.7% of the 2023-2025 base on a single district (44.0% of the 45-month total).*
 
 **Limitation.** The three series come from different measurement systems — bus ridership counts residents
 as well as visitors, the district × hour figure is a sample of visitor presence rather than a count of
