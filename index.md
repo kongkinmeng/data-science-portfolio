@@ -83,7 +83,7 @@ comparison). The report credits the full team: SONG ZHUOXI (coordination, plan, 
 composition), KONG KIN MENG, FONG HIO LAM (scribe), KUAN CHI KIT (quality review), FONG CHIN WAI
 (reporting and quality review) and XIAN QILAN (liaison).
 
-**Repository:** [CISC7204-ClassE-Team01-portfolio](https://github.com/kongkinmeng/CISC7204-ClassE-Team01-portfolio)
+**Repository:** [data-science-project](https://github.com/kongkinmeng/data-science-project)
 — data, `data_processed/` panels, scripts, notebooks, a self-contained dashboard, the redacted final report
 and the data dictionary. Student IDs are replaced by `[Student ID removed]`; no photographs, videos or
 photo-bearing slides are included.
